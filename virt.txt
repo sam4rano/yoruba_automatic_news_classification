@@ -248,3 +248,10 @@ for day in temps:
         hot_days += 1
 
 print(hot_days, "days were hot.")
+
+
+
+
+
+
+
